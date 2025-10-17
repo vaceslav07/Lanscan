@@ -11,6 +11,7 @@ package com.mycompany.lanscan.ui;
  */
 public class PC extends javax.swing.JPanel {
 
+    private String ip="";
     /**
      * Creates new form PC
      */

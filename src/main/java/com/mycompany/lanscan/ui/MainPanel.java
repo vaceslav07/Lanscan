@@ -118,7 +118,7 @@ public class MainPanel extends javax.swing.JPanel {
     }// </editor-fold>//GEN-END:initComponents
 private void createComp(int count, DefaultListModel d) {
         //d.getElementA(i)
-    jPanel1[] panels = new jPanel[count];
+    jPanel1 [] panels = new JPanel[count];
     jPanel1.removeAll();
     for(int i = 0; i < count; i++) {
             final JPanel dot = new JPanel();
@@ -130,7 +130,7 @@ private void createComp(int count, DefaultListModel d) {
         mainPanel.setLayout(new GridLayout(3, 3, 5, 5));
 
         for (int q = 0; q < panels.length; q++) {
-            jPanel.add(panels[q]);
+            mainPanel.add(panels[q]);
         }
         jPanel1.setLayout(new BorderLayout());
         jPanel1.add(mainPanel, BorderLayout.CENTER);
